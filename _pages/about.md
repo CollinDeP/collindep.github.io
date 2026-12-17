@@ -19,9 +19,7 @@ You can download my CV here (Updated October 7th, 2026): [Download CV (PDF)](/fi
 
 **Spending Money Earned by Someone Else on Yourself**
 
-with Aaron Enriquez, Ben Gilbert, and Linda Thunström
-
-In many contexts, people spend money that was not earned by themselves. To our knowledge, no study has tested the effects of money source on spending behavior. We develop an economic model to motivate an novel experiment using real couples. We find that people feel worse about spending money their partner earned and this significantly lowers their willingness to pay. 
+Many couples share joint accounts. Standard models predict that a person will spend more with partner-earned money if using a joint account, as their partner bears half the cost. But does who earned the money in that account affect a person’s willingness to pay for something for themselves, and pain of paying for it? I develop a theoretical model showing that if a person experiences a large enough psychological cost from spending partner-earned money, the standard prediction is reversed and they will pay less using partner-earned money. I design a novel experiment using 144 real romantic couples, with money they earned and incentivized willingness to pay elicitation. I place each partner’s earnings in an identical joint account, which holds opportunity cost and altruism fixed, so only the earner differs. I find that people are willing to pay about 11% less with partner-earned money, they rate paying with it as more painful, and they treat partner-earned money as though it costs about 12.5% more than their own. Who earned the money matters even for couples who pool their money.
 
 [Paper (PDF)](/files/DePaemelere_JMP.pdf){: .btn}
 
