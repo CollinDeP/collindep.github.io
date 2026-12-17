@@ -3,15 +3,13 @@ title: "Spending Money Earned by Someone Else on Yourself"
 collection: publications
 category: progress
 permalink: /publication/spending_others_money
-excerpt: "In many contexts, people spend money that was not earned by themselves. To our knowledge, no study has tested the effects of money source on spending behavior. We develop an economic model to motivate an novel experiment using real couples. We find that people feel worse about spending money their partner earned and this significantly lowers their willingness to pay."
-date: 2026-10-01
+excerpt: "Many couples share joint accounts. Standard models predict that a person will spend more with partner-earned money if using a joint account, as their partner bears half the cost. But does who earned the money in that account affect a person's willingness to pay for something for themselves, and pain of paying for it? I develop a theoretical model showing that if a person experiences a large enough psychological cost from spending partner-earned money, the standard prediction is reversed and they will pay less using partner-earned money. I design a novel experiment using 144 real romantic couples, with money they earned and incentivized willingness to pay elicitation. I place each partner's earnings in an identical joint account, which holds opportunity cost and altruism fixed, so only the earner differs. I find that people are willing to pay about 11% less with partner-earned money, they rate paying with it as more painful, and they treat partner-earned money as though it costs about 12.5% more than their own. Who earned the money matters even for couples who pool their money."
+date: 2026-12-17
 venue:
 slidesurl:
 paperurl: "/files/DePaemelere_JMP.pdf"
 citation:
 ---
-
-with [Aaron Enriquez](https://www.alaskapacific.edu/people/aaron-enriquez/), [Ben Gilbert](https://www.bengilbertecon.com/), and [Linda Thunström](https://www.uwyo.edu/business/about-us/directory/thunstrom-linda.html).
 
 Job Market Paper - [Paper (PDF)](/files/DePaemelere_JMP.pdf){: .btn}
 
